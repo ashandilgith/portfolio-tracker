@@ -1,4 +1,4 @@
-(ns portfolio.core)
+(ns portfolio-tracker.core)
 
 (defn value-of
   "Computes current value = quantity * price."
